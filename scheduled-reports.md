@@ -26,3 +26,5 @@ keeps its history; deleting it removes the delivery log as well.
 - A workspace can run up to 50 active schedules.
 - A single delivery renders at most 20 dashboard tiles.
 - Deliveries larger than 25 MB are sent as a download link instead of an attachment.
+
+## Filter context
