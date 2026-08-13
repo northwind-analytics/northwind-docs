@@ -36,3 +36,7 @@ Only workspace admins can publish or edit a template.
 
 - 10 published templates per workspace.
 - A template cannot span more than one warehouse.
+
+## Revoking a template
+
+Revoking a template disables every source created from it within one refresh cycle. Existing dashboards keep their layout but show a stale-source warning until an admin republishes the template or the analyst points the tile at another source.
