@@ -28,6 +28,13 @@ Every dashboard carries an owner and one of three statuses:
 Set the status from the dashboard header. New members should filter the gallery to
 **Maintained** before they build anything new.
 
+## Maintenance confirmation
+
+Every 90 days, the dashboard owner is prompted to confirm that the dashboard is
+still maintained. If they do not confirm, its status changes to **Unmaintained**
+until they act. To transfer responsibility, use the ownership control in the
+dashboard header to assign a new owner.
+
 ## Filters
 
 - Tile filters apply to a single tile.

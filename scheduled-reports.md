@@ -28,3 +28,6 @@ keeps its history; deleting it removes the delivery log as well.
 - Deliveries larger than 25 MB are sent as a download link instead of an attachment.
 
 ## Filter context
+
+Every scheduled report stores the filter set that produced it. The report header
+prints those filters so recipients can reproduce the numbers.
