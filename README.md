@@ -1,5 +1,3 @@
-> All documentation, commit messages, and change summaries for this repository are written in English.# Northwind Analytics — Product Docs
-
 Internal documentation for Northwind Analytics, a dashboard product for operations teams.
 
 | Doc | What it covers |
