@@ -8,6 +8,10 @@ Internal documentation for Northwind Analytics, a dashboard product for operatio
 | [Dashboard authoring](./dashboard-authoring.md) | Building, cloning, publishing, and owning dashboards |
 | [Scheduled reports](./scheduled-reports.md) | Sending a saved view on a fixed schedule |
 
+Each page is reviewed once per quarter. If a page has not been reviewed in the last
+quarter, open an issue rather than editing it silently, so that the review history
+stays accurate.
+
 These docs are written for teams rolling Northwind out company-wide. Keep every
 page task-first: what the reader is trying to do, then the steps, then the limits.
 
