@@ -19,3 +19,8 @@ page task-first: what the reader is trying to do, then the steps, then the limit
 - Steps are numbered; options and limits are bulleted.
 - Write in present tense and address the reader as "you".
 - Any behaviour that differs between personal and workspace scope must say so explicitly.
+
+## Filter context
+
+Every scheduled report stores the filter set that produced it and prints it in the
+report header, so recipients can reproduce the numbers they see.
