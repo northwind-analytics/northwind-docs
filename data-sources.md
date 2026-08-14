@@ -35,3 +35,9 @@ admin queue. Admins see pending requests in the workspace inbox.
 
 - 25 data sources per workspace.
 - Credentials are stored encrypted and are never shown again after saving.
+
+## Source retirement
+
+A data source with no active tiles for 60 days is flagged for retirement. Retiring a
+source keeps its query history for audit but blocks new tiles from selecting it, and
+any admin can restore it from the source detail page within 30 days.
