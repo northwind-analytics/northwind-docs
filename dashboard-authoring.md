@@ -45,3 +45,10 @@ dashboard header to assign a new owner.
 
 Draft dashboards are visible only to their owner. Publishing moves a dashboard into
 the workspace gallery and makes it eligible for scheduled delivery.
+
+## Duplicate detection
+
+When a new dashboard uses the same data source and more than half the same columns as
+an existing one, the editor shows a link to the existing dashboard before publishing.
+The author can dismiss the notice, but the link is recorded on both dashboards so
+teams can see where the overlap came from.
